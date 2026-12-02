@@ -1,0 +1,6 @@
+@LuneApi_HostAddress = http://localhost:5083
+
+GET {{LuneApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
