@@ -6,6 +6,8 @@ export interface TagItem {
   colorCode?: string | null;
 }
 
+export type FilterItem = TagItem;
+
 export interface ProductListItem {
   id: number;
   name: string;
@@ -27,6 +29,8 @@ export interface ProductImage {
   imageUrl: string;
   isPrimary: boolean;
 }
+
+export type ProductImageItem = ProductImage;
 
 export interface ProductDetails {
   id: number;

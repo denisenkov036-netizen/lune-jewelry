@@ -90,13 +90,14 @@ public class ProductsController : ControllerBase
                 ps.Stone.ColorCode
             })
         }).ToListAsync();
-
+        
         if (!string.IsNullOrWhiteSpace(search))
         {
             var term = search.Trim();
-            items = items.Where(p =>
-                p.Name.Contains(term, StringComparison.OrdinalIgnoreCase) ||
-                p.Description.Contains(term, StringComparison.OrdinalIgnoreCase))
+            items = items
+                .Where(p =>
+                    p.Name.Contains(term, StringComparison.OrdinalIgnoreCase) ||
+                    p.Description.Contains(term, StringComparison.OrdinalIgnoreCase))
                 .ToList();
         }
 

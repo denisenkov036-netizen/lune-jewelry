@@ -16,7 +16,7 @@ export function HomePage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetchProducts()
+    fetchProducts({ featured: true })
       .then((items) => setBestsellers(items.slice(0, 4)))
       .catch(console.error)
       .finally(() => setLoading(false));
