@@ -95,9 +95,7 @@ public class ProductsController : ControllerBase
         {
             var term = search.Trim();
             items = items
-                .Where(p =>
-                    p.Name.Contains(term, StringComparison.OrdinalIgnoreCase) ||
-                    p.Description.Contains(term, StringComparison.OrdinalIgnoreCase))
+                .Where(p => p.Name.Contains(term, StringComparison.OrdinalIgnoreCase))
                 .ToList();
         }
 

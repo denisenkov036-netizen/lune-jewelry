@@ -236,41 +236,41 @@ INSERT OR IGNORE INTO product_images
 SELECT p.id, v.image_url, v.is_primary, v.sort_order
 FROM (
     SELECT 'Каблучка «Нічний сапфір»' AS product_name,
-           '/images/ring.jpg' AS image_url, 1 AS is_primary, 1 AS sort_order
-    UNION ALL SELECT 'Каблучка «Нічний сапфір»', '/images/ring-side.jpg', 0, 2
-    UNION ALL SELECT 'Каблучка «Нічний сапфір»', '/images/ring-detail.jpg', 0, 3
+           '/images/products/ring-night-sapphire.jpg' AS image_url, 1 AS is_primary, 1 AS sort_order
+    UNION ALL SELECT 'Каблучка «Нічний сапфір»', '/images/products/ring-night-sapphire-2.jpg', 0, 2
+    UNION ALL SELECT 'Каблучка «Нічний сапфір»', '/images/products/ring-night-sapphire-3.jpg', 0, 3
 
-    UNION ALL SELECT 'Сережки «Квітка опівночі»', '/images/earrings.jpg', 1, 1
-    UNION ALL SELECT 'Сережки «Квітка опівночі»', '/images/earrings-side.jpg', 0, 2
-    UNION ALL SELECT 'Сережки «Квітка опівночі»', '/images/earrings-detail.jpg', 0, 3
+    UNION ALL SELECT 'Сережки «Квітка опівночі»', '/images/products/earrings-midnight-flower.jpg' AS image_url, 1 AS is_primary, 1 AS sort_order
+    UNION ALL SELECT 'Сережки «Квітка опівночі»', '/images/products/earrings-midnight-flower-2.jpg', 0, 2
+    UNION ALL SELECT 'Сережки «Квітка опівночі»', '/images/products/earrings-midnight-flower-3.jpg', 0, 3
 
-    UNION ALL SELECT 'Підвіска «Серп місяця»', '/images/pendant.jpg', 1, 1
-    UNION ALL SELECT 'Підвіска «Серп місяця»', '/images/pendant-side.jpg', 0, 2
-    UNION ALL SELECT 'Підвіска «Серп місяця»', '/images/pendant-detail.jpg', 0, 3
+    UNION ALL SELECT 'Підвіска «Серп місяця»', '/images/products/pendant-crescent-moon.jpg', 1 AS is_primary, 1 AS sort_order
+    UNION ALL SELECT 'Підвіска «Серп місяця»', '/images/products/pendant-crescent-moon-2.jpg', 0, 2
+    UNION ALL SELECT 'Підвіска «Серп місяця»', '/images/products/pendant-crescent-moon-3.jpg', 0, 3
 
-    UNION ALL SELECT 'Браслет «Тиха хвиля»', '/images/bracelet.jpg', 1, 1
-    UNION ALL SELECT 'Браслет «Тиха хвиля»', '/images/bracelet-side.jpg', 0, 2
-    UNION ALL SELECT 'Браслет «Тиха хвиля»', '/images/bracelet-detail.jpg', 0, 3
+    UNION ALL SELECT 'Браслет «Тиха хвиля»', '/images/products/bracelet-quiet-wave.jpg', 1, 1
+    UNION ALL SELECT 'Браслет «Тиха хвиля»', '/images/products/bracelet-quiet-wave-2.jpg', 0, 2
+    UNION ALL SELECT 'Браслет «Тиха хвиля»', '/images/products/bracelet-quiet-wave-3.jpg', 0, 3
 
-    UNION ALL SELECT 'Каблучка «Орбіта»', '/images/ring-orbita.jpg', 1, 1
-    UNION ALL SELECT 'Каблучка «Орбіта»', '/images/ring-orbita-side.jpg', 0, 2
-    UNION ALL SELECT 'Каблучка «Орбіта»', '/images/ring-orbita-detail.jpg', 0, 3
+    UNION ALL SELECT 'Каблучка «Орбіта»', '/images/products/ring-orbit.jpg', 1, 1
+    UNION ALL SELECT 'Каблучка «Орбіта»', '/images/products/ring-orbit-2.jpg', 0, 2
+    UNION ALL SELECT 'Каблучка «Орбіта»', '/images/products/ring-orbit-3.jpg', 0, 3
 
-    UNION ALL SELECT 'Сережки «Перлинний ранок»', '/images/pearl-earrings.jpg', 1, 1
-    UNION ALL SELECT 'Сережки «Перлинний ранок»', '/images/pearl-earrings-side.jpg', 0, 2
-    UNION ALL SELECT 'Сережки «Перлинний ранок»', '/images/pearl-earrings-detail.jpg', 0, 3
+    UNION ALL SELECT 'Сережки «Перлинний ранок»', '/images/products/earrings-pearl-morning.jpg', 1, 1
+    UNION ALL SELECT 'Сережки «Перлинний ранок»', '/images/products/earrings-pearl-morning-2.jpg', 0, 2
+    UNION ALL SELECT 'Сережки «Перлинний ранок»', '/images/products/earrings-pearl-morning-3.jpg', 0, 3
 
-    UNION ALL SELECT 'Підвіска «Сонячний промінь»', '/images/sun-pendant.jpg', 1, 1
-    UNION ALL SELECT 'Підвіска «Сонячний промінь»', '/images/sun-pendant-side.jpg', 0, 2
-    UNION ALL SELECT 'Підвіска «Сонячний промінь»', '/images/sun-pendant-detail.jpg', 0, 3
+    UNION ALL SELECT 'Підвіска «Сонячний промінь»', '/images/products/pendant-sun-ray.jpg', 1, 1
+    UNION ALL SELECT 'Підвіска «Сонячний промінь»', '/images/products/pendant-sun-ray-2.jpg', 0, 2
+    UNION ALL SELECT 'Підвіска «Сонячний промінь»', '/images/products/pendant-sun-ray-3.jpg', 0, 3
 
-    UNION ALL SELECT 'Каблучка «Лінія світла»', '/images/light-ring.jpg', 1, 1
-    UNION ALL SELECT 'Каблучка «Лінія світла»', '/images/light-ring-side.jpg', 0, 2
-    UNION ALL SELECT 'Каблучка «Лінія світла»', '/images/light-ring-detail.jpg', 0, 3
+    UNION ALL SELECT 'Каблучка «Лінія світла»', '/images/products/ring-light-line.jpg', 1, 1
+    UNION ALL SELECT 'Каблучка «Лінія світла»', '/images/products/ring-light-line-2.jpg', 0, 2
+    UNION ALL SELECT 'Каблучка «Лінія світла»', '/images/products/ring-light-line-3.jpg', 0, 3
 
-    UNION ALL SELECT 'Браслет «Сузір’я»', '/images/constellation-bracelet.jpg', 1, 1
-    UNION ALL SELECT 'Браслет «Сузір’я»', '/images/constellation-bracelet-side.jpg', 0, 2
-    UNION ALL SELECT 'Браслет «Сузір’я»', '/images/constellation-bracelet-detail.jpg', 0, 3
+    UNION ALL SELECT 'Браслет «Сузір’я»', '/images/products/bracelet-constellation.jpg', 1, 1
+    UNION ALL SELECT 'Браслет «Сузір’я»', '/images/products/bracelet-constellation-2.jpg', 0, 2
+    UNION ALL SELECT 'Браслет «Сузір’я»', '/images/products/bracelet-constellation-3.jpg', 0, 3
 ) AS v
 JOIN products p ON p.name = v.product_name;
 
